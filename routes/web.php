@@ -19,3 +19,9 @@ Route::get('/', function () {
 });
 
 Route::get('/bakery', [PrincipalController::class, 'bakery']);
+
+route::get('/contato',[principalcontroller::class,'contato']);
+
+route::get('/sobrenos',[principalcontroller::class,'sobrenos']);
+
+route::post('/contato',[principalcontroller::class,'enviarcontato']);

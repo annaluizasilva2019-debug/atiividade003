@@ -9,4 +9,16 @@ class PrincipalController extends Controller
     public function bakery(){
         return view ('bakery');
     }
+
+    public function contato(){
+        return view ('contato');
+    }
+
+    public function sobrenos(){
+        return view ('sobrenos');
+    }
+
+    public function enviarContato(Request $request){
+        dd($request ->post());
+    }
 }
